@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bosmandikmen-dotcom.github.io/emresa-ev-yemekleri/sitemap.xml

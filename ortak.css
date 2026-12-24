@@ -1,0 +1,17 @@
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--yazi),system-ui,sans-serif;font-size:1.0625rem;line-height:1.4;color:var(--koyu);background:var(--kagit);overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.sahne{position:relative;height:100svh;min-height:600px;max-height:1100px;overflow:hidden;background:var(--zemin);color:var(--ust);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.bas{position:absolute;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:1rem 1.15rem;gap:1rem}
+.bas b{font-size:1.12rem;letter-spacing:-.01em;line-height:1.1}.bas small{display:block;font-size:.84rem;font-weight:500;opacity:.86;margin-top:.12rem}
+.hap{display:inline-flex;align-items:center;justify-content:center;min-height:3.35rem;padding:0 1.6rem;border-radius:99px;font-weight:700;font-size:1.09rem;white-space:nowrap;transition:transform .16s}
+.hap:active{transform:scale(.96)}
+.govde{padding:4.2rem 1.15rem 3rem;max-width:44rem;margin:auto}
+.govde h2{font-family:var(--baslik);font-weight:var(--kalin,900);line-height:.9;letter-spacing:-.015em}
+.liste{list-style:none;padding:0;margin-top:1.8rem}.liste li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.95rem 0;border-top:2px solid currentColor}.liste li:last-child{border-bottom:2px solid currentColor}
+.liste b{font-size:1.28rem;letter-spacing:-.015em;line-height:1.15}.liste span{font-size:.97rem;opacity:.72;display:block;font-weight:400;margin-top:.18rem;letter-spacing:0;max-width:29ch;text-wrap:balance}.liste em{font-style:normal;font-weight:700;font-size:1.28rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.saat{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1.4rem;margin-top:1.4rem;font-variant-numeric:tabular-nums}
+.not{font-size:.92rem;opacity:.72;margin-top:1.3rem}
+@media(min-width:820px){.bas{padding:1.6rem 2.4rem}.govde{padding-top:6rem}}
